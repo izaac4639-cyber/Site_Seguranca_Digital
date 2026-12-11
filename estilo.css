@@ -1,0 +1,136 @@
+.corpo {
+background-color: #0D1B2A;
+
+}
+.seguranca {
+    background-color: #00E676;
+    font-family: 'Courier New';
+}
+.urgente{
+    background-color: #FFFDE7;
+}
+.boas{
+    font-family: 'Courier New';
+    background-color: #0D1B2A;
+}
+.paragrafo1{
+    font-style: italic;
+    text-align: center;
+    color:#0D1B2A;
+    font-size: 20px;
+    font-family: Verdana;
+}
+.paragrafo2{
+    font-size: 20px;
+    text-align: left;
+    color: #E0E1DD;
+}
+.paragrafo3 {
+    font-size: 20px;
+    text-align: left;
+    color: #E0E1DD;
+}
+.paragrafo4{
+    font-size: 20px;
+        text-align: left;
+        color: #E0E1DD;
+}
+.paragrafo5{
+    font-size: 20px;
+    text-align: left;
+    color: #E0E1DD;
+
+}
+.paragrafo6{
+    font-size: 20px;
+    text-align: left;
+    color:  #E0E1DD;
+}
+
+.span1{
+    color:#D50000;
+    font-weight: bold;
+}
+.span2{
+    color: #00E676;
+    font-weight: bold;
+}
+.span3{
+   color:  #FF5252;
+   font-weight: bold;
+}
+.span4{
+    font-style: italic;
+    font-weight: bold;
+
+}
+.span5{
+    color: #FFD600;
+    font-weight: bold;
+}
+.span6{
+    color: #D50000;
+    font-weight: bold;
+
+}
+.span7{
+    font-weight: bold;
+}
+.span8{
+    color: #FF5252;
+    font-weight: bold;
+}
+.spanf{
+    color: #D50000;
+    font-weight: bold;
+}
+.h1 {
+    font-size: 80px; 
+    color:#0D1B2A ;
+    text-align: center;
+}
+.senhas{
+    font-family: 'Courier New';
+    background-color: #1B263B;
+
+}
+.PHISHING{
+    font-family:'Courier New' ;
+    background-color: #3D1A1A;
+
+}
+.praticas{
+    font-size: 40px;
+    text-align: left;
+    font-weight: bold;
+    color: #00E676;
+}
+.final{
+    background-color: #FFD600;
+}
+.phishing2{
+    font-size: 40px;
+    text-align: left;
+    font-weight: bold;
+    color: #FF5252;
+}
+.senhasp{
+    font-size: 40px;
+    text-align: left;
+    font-weight: bold;
+    color:#00E676;
+}
+.final {
+   font-style: italic;
+   text-align: center;
+   color: #0D1B2A ;
+   font-family: Arial;
+   font-size: 20px;
+}
+.urgente2{
+    font-family: Arial;
+    font-size:22px;
+    color: #000000;
+    text-align: left;
+
+}
